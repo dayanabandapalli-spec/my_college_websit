@@ -1,0 +1,16 @@
+{
+  "name": "my-college",
+  "version": "1.0.0",
+  "description": "Premium Full-Stack College Management System for My College",
+  "private": true,
+  "scripts": {
+    "dev" : "nodemon index.js",
+    "start" : "node index.js",
+    "db:init" : "node scripts/initDb.js",
+    "db:seed" : "node scripts/seedDb.js"
+    
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
